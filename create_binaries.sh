@@ -16,6 +16,7 @@ for i in $TARGETARCH; do
 	[ "$dirarch" = "aarch64" ] && dirarch=arm64
 	[ "$dirarch" = "armv7l" ] && dirarch=armv7
 	[ "$dirarch" = "ppc64el" ] && dirarch=ppc64le
+	[ "$dirarch" = "riscv64" ] && dirarch=riscv64
 	[ "$dirarch" = "powerpc64le" ] && dirarch=ppc64le
 	[ "$dirarch" = "mips64el" ] && dirarch=mips64el
 	[ "$dirarch" = "s390x" ] && dirarch=s390x

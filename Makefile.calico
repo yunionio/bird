@@ -37,10 +37,10 @@ BINARIES_FILES = bird birdcl bird6
 BINARIES = $(addprefix dist/$(ARCH)/,$(BINARIES_FILES))
 
 CONTAINER_BASENAME ?= bird
-CONTAINER_NAME ?= calico/$(CONTAINER_BASENAME)
+CONTAINER_NAME ?= yunion/$(CONTAINER_BASENAME)
 
 DIND_CONTAINER_BASENAME ?= bird-dind
-DIND_CONTAINER_NAME ?= calico/$(DIND_CONTAINER_BASENAME)
+DIND_CONTAINER_NAME ?= yunion/$(DIND_CONTAINER_BASENAME)
 
 # Version of this repository as reported by git.
 CALICO_GIT_VER := $(shell git describe --tags --dirty --always)
